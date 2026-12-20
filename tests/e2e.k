@@ -10,5 +10,10 @@ fn main() {
     let bad = publish_pdfmerge::merge_pages(4, bad_ord[..], 2);
     assert(!bad.ok && bad.rc == 2);
     assert(publish_pdfmerge::pdfmerge_diagnostic(bad.rc) == "page_index_out_of_bounds");
+
+    let b1 = publish_pdfmerge::merge_pages(0, ord[..], 1);
+    assert(!b1.ok && b1.rc == 1);
+    assert(publish_pdfmerge::pdfmerge_diagnostic(0) == "ok");
+    assert(publish_pdfmerge::pdfmerge_diagnostic(1) == "empty_merge_plan_or_source");
     print("E2E OK");
 }
