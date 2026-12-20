@@ -1,0 +1,8 @@
+{
+  "scope": "PDF 页面重排合并引擎，校验 1 基页码范围 [1, total_pages]、支持跨文档拼接并拒绝越界页码或空选页。",
+  "domain": "文档总页数、选页索引数组越界与非空校验共 16 组页面合并验证。",
+  "mutant": [
+    "        if order[i] < 1 || order[i] > src_pages {",
+    "        if order[i] < 1 || order[i] > src_pages + 1 {"
+  ]
+}
