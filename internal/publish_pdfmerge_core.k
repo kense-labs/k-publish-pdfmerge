@@ -1,4 +1,4 @@
-namespace core;
+namespace publish_pdfmerge_core;
 
 import std;
 

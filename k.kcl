@@ -1,6 +1,6 @@
 package {
     name = "publish_pdfmerge"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1943 K 页面重排合并 (行业与生态 / 内容出版)"

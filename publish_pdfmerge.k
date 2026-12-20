@@ -1,7 +1,7 @@
 namespace publish_pdfmerge;
 
 import std;
-import .internal.core;
+import .internal.publish_pdfmerge_core;
 
 struct MergePlan {
     ok:                  bool = false,
@@ -25,5 +25,5 @@ fn merge_pages(src_pages: i64, order: const i64[:], n: i64) -> MergePlan {
             return MergePlan { ok: false, rc: 2, .. };
         }
     }
-    return MergePlan { ok: true, rc: 0, output_pages: n, unique_source_pages: core::count_unique_pages(order, n) };
+    return MergePlan { ok: true, rc: 0, output_pages: n, unique_source_pages: publish_pdfmerge_core::count_unique_pages(order, n) };
 }
