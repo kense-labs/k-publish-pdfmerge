@@ -2,7 +2,7 @@ namespace publish_pdfmerge_core;
 
 import std;
 
-fn count_unique_pages(order: const i64[:], n: i64) -> i64 {
+inline fn count_unique_pages(order: const i64[:], n: i64) -> i64 {
     var uniq: i64 = 0;
     for i in 0..n {
         var dup = false;
